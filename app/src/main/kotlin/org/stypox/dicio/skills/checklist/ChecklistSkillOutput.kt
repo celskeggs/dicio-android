@@ -13,7 +13,4 @@ open class ChecklistSkillOutput(private val literal: String, private val interac
 
     override fun getInteractionPlan(ctx: SkillContext): InteractionPlan =
         interactionPlan
-
-    fun updateText(update: (String) -> String): ChecklistSkillOutput =
-        ChecklistSkillOutput(update(literal), interactionPlan)
 }
